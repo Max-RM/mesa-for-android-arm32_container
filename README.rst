@@ -2,6 +2,9 @@
 ======================================================
 
 
+For Debian 13 armhf with Adreno and Android KGSL see the
+`native build recipe <build-support/armhf-kgsl/README.md>`_.
+
 Source
 ------
 
